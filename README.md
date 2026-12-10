@@ -16,7 +16,7 @@
 
 **Live explorer:** [elbow-torque-explorer.streamlit.app](https://elbow-torque-explorer.streamlit.app) shows the validation trap model by model, the pitcher-versus-pitch variance split, and a body-size baseline. It reads only the committed tables.
 
-**Author:** Andres Perez, M.S. Kinesiology (Biomechanics)
+**Author:** Andres Perez, M.S. Kinesiology (Biomechanics), in progress
 
 ![Model ladder](reports/figures/fig1_model_ladder.png)
 
